@@ -49,7 +49,7 @@ const LINKS = [
 const TOOLS = [
   { icon: "📋", title: "EKİP Personel İzin Bilgisi Raporlama", desc: "EKİP sisteminde toplu personel izin ve rapor bilgisi listeleme özelliği olmadığından harici olarak kullanılır.", url: "araclar/ekip-izin-raporu/index.html" },
   { icon: "📌", title: "Hızlı Erişim Menüsü", desc: "İhtiyacınız olabilecek tüm bağlantılara istediğinizde anında erişin!", url: "araclar/hizli-erisim-menusu/index.html" },
-  { icon: "📑", title: "PDF Düzenleyici", desc: "PDF dosyalarınızı güvenle birleştirin, ayırın, döndürün, sıkıştırın ve koruyun.", url: "araclar/pdf-duzenleyici/index.html" },
+  { icon: "🖥️", title: "AKGÜN Hızlı Erişim", desc: "AKGÜN sistemlerine, açık olan herhangi bir web sayfasının üzerinden hızla erişin.", url: "araclar/akgun-hizli-erisim/index.html" },  { icon: "📑", title: "PDF Düzenleyici", desc: "PDF dosyalarınızı güvenle birleştirin, ayırın, döndürün, sıkıştırın ve koruyun.", url: "araclar/pdf-duzenleyici/index.html" },
   { icon: "🔤", title: "Harf Çevirme", desc: "Metni büyük harf, küçük harf, ters ve baş harfi büyük gibi biçimlere çevirir.", url: "araclar/harf-cevirme/index.html" }
 ];
 
