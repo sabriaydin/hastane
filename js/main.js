@@ -30,7 +30,7 @@ function cardHTML(l, i) {
 
 /* Giriş animasyonu bitene kadar düğmeler pasif kalır */
 const intro = $("intro");
-const readyTimer = setTimeout(() => intro.classList.add("ready"), 3000);
+const readyTimer = setTimeout(() => intro.classList.add("ready"), 1200);
 
 /* Herhangi bir tuşa veya ekrana basılınca animasyon hızlıca geçilir */
 function skipIntro() {
